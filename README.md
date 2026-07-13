@@ -1,6 +1,6 @@
 <div align="center">
   
-  <h1>Hola 👋, soy José</h1>
+  <h1>Hey 👋, I'm Jose</h1>
   <h3>Double degree student in Mathematics and Computer Science at the University of Seville 💻</h3>
   
   <p>
