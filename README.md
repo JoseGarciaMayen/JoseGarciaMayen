@@ -1,10 +1,10 @@
 <div align="center">
   
   <h1>Hola 👋, soy José</h1>
-  <h3>Estudiante del Doble Grado en Matemáticas e Ingeniería Informática en la Universidad de Sevilla 💻</h3>
+  <h3>Double degree student in Mathematics and Computer Science at the University of Seville 💻</h3>
   
   <p>
-    <a href="https://josegarciamayen.com"><b>🌐 Visita mi Portfolio</b></a>
+    <a href="https://josegarciamayen.com"><b>🌐 Visit my portfolio</b></a>
   </p>
 
   <p>
