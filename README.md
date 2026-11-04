@@ -1,62 +1,56 @@
 <div align="center">
-  
+
   <h1>Hey 👋, I'm Jose</h1>
-  <h3>Double degree student in Mathematics and Computer Science at the University of Seville 💻</h3>
-  
+  <h3>Double degree in Mathematics & Computer Science · University of Seville</h3>
+
   <p>
-    <a href="https://josegarciamayen.com"><b>🌐 Visit my portfolio</b></a>
+    <b>Building production-grade AI systems:</b> RAG pipelines, ML/MLOps workflows, and developer tooling.
   </p>
 
   <p>
-    <a href="https://linkedin.com/in/jose-garcía-mayén-009732370">
-      <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a> 
-    <a href="mailto:josegarciamayen@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-    </a>
+    <a href="https://josegarciamayen.com"><b>🌐 Portfolio</b></a> ·
+    <a href="https://linkedin.com/in/jose-garcia-mayen-009732370">LinkedIn</a> ·
+    <a href="mailto:josegarciamayen@gmail.com">Email</a>
   </p>
 
-  <br>
+</div>
 
-  <h3>💻 Tech Stack</h3>
-  
-  <p>
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
-    <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript">
-    <img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash">
-    <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  </p>
-  
-  <p>
-    <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI">
-    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React">
-  </p>
+---
 
-  <p>
-    <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" alt="TensorFlow">
-    <img src="https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white" alt="Keras">
-    <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn">
-  </p>
+### 🚀 Featured Projects
 
-  <p>
-    <img src="https://img.shields.io/badge/DVC-13B1A1?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC">
-    <img src="https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=mlflow&logoColor=blue" alt="MLflow">
-    <img src="https://img.shields.io/badge/ClearML-0F172A?style=for-the-badge&logo=clearml&logoColor=white" alt="ClearML">
-  </p>
+| Project | What it does | Stack |
+|---|---|---|
+| **[arxiv-rag](https://github.com/JoseGarciaMayen/arxiv-rag)** | Production-grade RAG over arXiv papers: hybrid retrieval (BM25 + vector), re-ranking, streaming answers, and reproducible benchmarks. | Python · FastAPI · Vector DB · LLMs |
+| **[HeartWaveML](https://github.com/JoseGarciaMayen/HeartWaveML)** | End-to-end MLOps pipeline for ECG classification with a rigorous inter-patient split to prevent data leakage. | PyTorch · MLflow · DVC · scikit-learn |
+| **[remote-bridge](https://github.com/JoseGarciaMayen/remote-bridge)** | CLI that turns Kaggle notebooks into a secure remote shell for GPU/TPU workflows — no SSH required. | Python · Jupyter protocol · CLI design |
+| **[ussync](https://github.com/JoseGarciaMayen/ussync)** | Native Android app for syncing university materials: SSO/MFA, conditional download rules, background sync, auto-updater via GitHub Releases. | Kotlin · WorkManager · Android SDK |
+| **[athlete-lens](https://github.com/JoseGarciaMayen/athlete-lens)** | Biomechanical analysis suite using YOLOv8 for pose estimation, with a FastAPI backend and React dashboard. | YOLOv8 · FastAPI · React |
 
-  <p>
-    <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-    <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-    <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white" alt="Scipy">
-    <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" alt="Matplotlib">
-  </p>
+---
 
-  <p>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-    <img src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX">
-    <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
-  </p>
+### 🛠️ Tech Stack
 
-  <br>
+**Languages** · Python · JavaScript · Bash · SQL · Kotlin
 
+**AI / ML** · PyTorch · TensorFlow · Keras · scikit-learn · Hugging Face · RAG · LLMs
+
+**MLOps** · MLflow · DVC · ClearML · Docker · reproducible pipelines
+
+**Backend / Frontend** · FastAPI · React · REST APIs
+
+**Data** · NumPy · Pandas · SciPy · Matplotlib
+
+---
+
+### 📌 Currently
+
+- 🔬 Elevating **arxiv-rag** with reproducible benchmarks and DeepSeek-powered retrieval improvements.
+- 🫀 Pushing **HeartWaveML** toward stronger inter-patient F1 with sequence models and RR-interval features.
+- 🧬 Exploring **fine-tuning (LoRA/QLoRA)** vs. RAG vs. few-shot for domain-specific tasks.
+
+---
+
+<div align="center">
+  <i>Open to ML Engineer, MLOps and AI Software Engineer roles — and to freelance ML work.</i>
 </div>
