@@ -9,7 +9,7 @@
 
   <p>
     <a href="https://josegarciamayen.com"><b>🌐 Portfolio</b></a> ·
-    <a href="https://linkedin.com/in/jose-garcia-mayen-009732370">LinkedIn</a> ·
+    <a href="https://www.linkedin.com/in/jose-garc%C3%ADa-may%C3%A9n-009732370">LinkedIn</a> ·
     <a href="mailto:josegarciamayen@gmail.com">Email</a>
   </p>
 
