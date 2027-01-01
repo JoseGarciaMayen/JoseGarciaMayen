@@ -47,7 +47,7 @@
 
 - 🫀 Preparing **HeartWaveML** for edge deployment on an **ESP32-S3 + AD8232** with causal streaming preprocessing and static INT8 quantization (`trf_tiny_mf`, `79.8 KB`).
 - 🔬 Maintaining **arxiv-rag** live on Hugging Face Spaces + Supabase with hybrid BM25 + pgvector retrieval, `/metrics` observability, and multi-provider LLM benchmarks.
-- 🧬 Exploring **fine-tuning (LoRA/QLoRA)** vs. RAG vs. few-shot for domain-specific tasks.
+- ⚡ Learning **electronics and embedded hardware** (microcontrollers, circuits, and sensors) to connect ML models with physical devices.
 
 ---
 
